@@ -3,9 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>bfsdxy · 个人主页</title>
-  <meta name="description" content="bfsdxy 的个人主页 —— 学生、技术爱好者，喜欢用代码把想法变成现实。">
+  <title>赵博轩 · 个人作品集</title>
+  <meta name="description" content="赵博轩（bfsdxy）的个人作品集：独立完成的 Maze Lab 迷宫寻路可视化实验室，以及团队项目初燃 · 家庭初期火灾提示原型。">
   <meta name="theme-color" content="#f8fafc">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="赵博轩 · 个人作品集">
+  <meta property="og:description" content="一个独立完成的前端作品，一个和团队一起做的产品原型。">
+  <meta property="og:url" content="https://bfsdxy.github.io/">
+  <link rel="canonical" href="https://bfsdxy.github.io/">
   <link rel="stylesheet" href="style.css">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%234f46e5'/%3E%3Ctext x='50' y='70' font-size='52' text-anchor='middle' fill='white' font-family='sans-serif'%3Eb%3C/text%3E%3C/svg%3E">
 </head>
@@ -14,13 +19,12 @@
 
   <header class="site-header">
     <div class="container header-inner">
-      <a class="logo" href="#top">bfsdxy<span>.</span></a>
+      <a class="logo" href="#top" aria-label="回到首页">赵博轩<span>.</span></a>
       <nav class="nav" aria-label="主导航">
-        <a href="#about">关于</a>
-        <a href="#skills">技能</a>
         <a href="#projects">项目</a>
+        <a href="#about" class="hide-sm">关于</a>
         <a href="#contact">联系</a>
-        <button id="themeToggle" class="theme-toggle" type="button" aria-label="切换浅色/深色主题" title="切换主题">🌙</button>
+        <button id="themeToggle" class="theme-toggle" type="button" aria-label="切换浅色或深色主题" title="切换主题">🌙</button>
       </nav>
     </div>
   </header>
@@ -29,81 +33,151 @@
     <section class="hero container" id="top">
       <div class="hero-text">
         <p class="eyebrow">你好，我是</p>
-        <h1>bfsdxy</h1>
-        <p class="tagline">学生 · 技术爱好者</p>
-        <p class="hero-desc">我喜欢用代码把想法变成可运行的小东西，也喜欢探索新工具、整理学习笔记，和同学一起做项目。</p>
+        <h1>赵博轩<span class="title-dot">.</span></h1>
+        <p class="tagline">Boxuan Zhao · <span>@bfsdxy</span></p>
+        <p class="hero-desc">一名对编程和 AI 产品感兴趣的学生。我喜欢从一个小问题出发，把想法做成可以打开、可以点击的东西；这里放着我独立完成的作品，也记录我在团队里负责的那一部分。</p>
         <div class="hero-actions">
-          <a class="btn primary" href="#projects">看看我的项目</a>
-          <a class="btn ghost" href="#contact">联系我</a>
+          <a class="btn primary" href="#projects">看看我的项目 <span aria-hidden="true">↓</span></a>
+          <a class="btn ghost" href="https://github.com/bfsdxy" target="_blank" rel="noopener">GitHub · @bfsdxy <span aria-hidden="true">↗</span></a>
         </div>
       </div>
-      <div class="hero-card" aria-hidden="true">
-        <div class="avatar">b</div>
-        <div class="hero-card-info">
-          <strong>bfsdxy</strong>
-          <span>在线 · 持续学习中</span>
+
+      <aside class="hero-card" aria-label="精选项目索引">
+        <p class="hero-card-title">FEATURED WORK / 精选作品</p>
+        <a class="index-item" href="#maze-lab">
+          <span class="index-num">01</span>
+          <span class="index-copy"><strong>Maze Lab</strong><small>个人项目 · 寻路可视化</small></span>
+          <span class="index-arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="index-item" href="#newburn">
+          <span class="index-num">02</span>
+          <span class="index-copy"><strong>初燃 · NewBurn</strong><small>团队项目 · 火灾提示原型</small></span>
+          <span class="index-arrow" aria-hidden="true">→</span>
+        </a>
+      </aside>
+    </section>
+
+    <section class="section container" id="projects" aria-labelledby="projects-title">
+      <div class="section-head">
+        <h2 id="projects-title"><span class="num">01</span>项目</h2>
+        <p class="section-lead">一个独立完成的前端作品，一个和团队一起做的产品原型。每个项目都能直接打开体验，也能看到源代码。</p>
+      </div>
+
+      <div class="project-grid">
+        <article class="project" id="maze-lab" aria-labelledby="maze-title">
+          <a class="project-media maze-media" href="https://bfsdxy.github.io/maze-lab/" target="_blank" rel="noopener" aria-label="打开 Maze Lab 在线体验（新标签页）">
+            <img src="assets/maze-lab.png" alt="Maze Lab 首页：深色实验室界面，大标题写着「看见算法，走出迷宫」。" width="1440" height="1100" loading="lazy">
+          </a>
+          <div class="project-body">
+            <div class="badges">
+              <span class="badge personal">个人项目</span>
+              <span class="badge">HTML · CSS · JavaScript</span>
+            </div>
+            <h3 id="maze-title">Maze Lab · 迷宫寻路可视化实验室</h3>
+            <p>在浏览器里随机生成迷宫，用动画把 BFS、DFS 和 A* 的搜索过程画出来。可以调速度、手动画墙，还能让三种算法同场竞速，实时比较访问节点数、路径长度和耗时。</p>
+            <ul class="highlights">
+              <li>3 种寻路算法 · 25×25 迷宫 · 零外部依赖</li>
+              <li>点一下算法卡片，就能看到搜索轨迹和结果</li>
+            </ul>
+            <div class="contribution">
+              <p class="contribution-title">实现小记 · 从算法到画面</p>
+              <ul>
+                <li>迷宫用 <code>Uint8Array</code> 存网格、<code>Int32Array</code> 存父节点与代价；BFS 用循环数组队列，A* 用手写二叉最小堆。</li>
+                <li>用 Canvas 2D 和 <code>requestAnimationFrame</code> 逐帧渲染，支持高 DPI、暂停和手动编辑迷宫。</li>
+              </ul>
+            </div>
+            <div class="links">
+              <a class="btn primary" href="https://bfsdxy.github.io/maze-lab/" target="_blank" rel="noopener">在线体验 <span aria-hidden="true">↗</span></a>
+              <a class="btn ghost" href="https://github.com/bfsdxy/maze-lab" target="_blank" rel="noopener">查看源代码 <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project" id="newburn" aria-labelledby="newburn-title">
+          <a class="project-media newburn-media" href="https://ix349.github.io/NewBurn/" target="_blank" rel="noopener" aria-label="打开初燃团队共享演示（新标签页）">
+            <img src="assets/newburn.png" alt="初燃演示界面：厨房油锅起火的示意画面、待机中的大字提示，以及四个模拟传感器读数。" width="1280" height="800" loading="lazy">
+          </a>
+          <div class="project-body">
+            <div class="badges">
+              <span class="badge team">团队项目 · vibe coding group</span>
+              <span class="badge">JavaScript · TensorFlow.js</span>
+            </div>
+            <h3 id="newburn-title">初燃 · 家庭初期火灾提示原型</h3>
+            <p>面向家庭厨房初期火灾的纯软件原型：用模拟的温度、烟雾、一氧化碳与视觉线索判断火情级别，再用大字和语音提示下一步该做什么。它只做提示，不灭火，也不替代 119。</p>
+            <div class="contribution">
+              <p class="contribution-title">我的贡献 · 感知与模型</p>
+              <ul>
+                <li>设计感知模块的契约与规则版基线，接入本地 TensorFlow.js 图像分类模型，并补上模型测试页和模型卡。</li>
+                <li>把感知阈值与状态机对齐（40 °C / 0.06 obs/m / 2 ppm CO），用 16 帧回归验证规则版输出。</li>
+                <li>撰写感知问答与 90 秒演示脚本，并提交改动把演示范围收敛为「厨房油锅起火」这一个场景。</li>
+              </ul>
+            </div>
+            <div class="links">
+              <a class="btn primary" href="https://ix349.github.io/NewBurn/" target="_blank" rel="noopener">团队共享演示（静音版）<span aria-hidden="true">↗</span></a>
+              <a class="btn ghost" href="https://github.com/Franxisfranxis/NewBurn" target="_blank" rel="noopener">团队源代码 <span aria-hidden="true">↗</span></a>
+            </div>
+            <p class="fineprint">公开演示版由队友 IX349 发布，不含语音和模型权重；完整的语音、感知与测试材料见团队仓库。</p>
+          </div>
+        </article>
+      </div>
+
+      <aside class="more-work" aria-labelledby="more-title">
+        <div class="more-work-copy">
+          <p class="more-kicker">其他团队作品 · Three.js 3D 闯关</p>
+          <h3 id="more-title">奶娃的草原大冒险</h3>
+          <p>操纵几何体奶娃，用子弹清掉草原上的 23 只捣蛋怪，再打碎守在出口门前的魔王。我负责<strong>连击与得分系统</strong>：命中累计连击、3 秒断连、最高 2.0 倍伤害倍率，以及 HUD 连击条和结算页的本局得分。</p>
+        </div>
+        <div class="links compact">
+          <a class="text-link" href="https://franxisfranxis.github.io/vibecoding_homework_game/" target="_blank" rel="noopener">在线试玩 <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="https://github.com/Franxisfranxis/vibecoding_homework_game" target="_blank" rel="noopener">源代码 <span aria-hidden="true">↗</span></a>
+        </div>
+      </aside>
+    </section>
+
+    <section class="section container" id="about" aria-labelledby="about-title">
+      <div class="section-head">
+        <h2 id="about-title"><span class="num">02</span>关于我</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-copy">
+          <p class="lead">我是赵博轩，一名正在学习用代码和 AI 工具做产品的学生。</p>
+          <p>我喜欢从一个小问题出发，把想法做成能打开、能点击的小作品。做项目的过程中，我也在练习说清楚：问题是什么、自己做了什么、怎么确认它真的可用，以及下一步还可以改什么。</p>
+          <p>这个主页最早是 Week 5 的个人主页作业，现在继续更新为我的作品集。它用纯 HTML、CSS 和 JavaScript 搭建，托管在 GitHub Pages 上。</p>
+        </div>
+        <div class="skill-box">
+          <h3>常用工具</h3>
+          <div class="tags">
+            <span class="tag">HTML / CSS</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">Python</span>
+            <span class="tag">Git / GitHub</span>
+            <span class="tag">GitHub Pages</span>
+            <span class="tag">AI 辅助编程</span>
+            <span class="tag">算法可视化</span>
+            <span class="tag">持续学习</span>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section container" id="about">
-      <h2><span class="num">01</span> 关于我</h2>
-      <p class="lead">我是一名普通的学生，对编程和互联网世界充满好奇。</p>
-      <p>我相信“做中学”：比起只看教程，我更喜欢动手把一个小想法一步步实现出来。平时我会写一些网页小作品，也乐于把踩过的坑记录下来。</p>
-      <p>这个站点是我用纯 HTML、CSS 和一点点 JavaScript 手工搭建的，托管在 GitHub Pages 上。</p>
-    </section>
-
-    <section class="section container" id="skills">
-      <h2><span class="num">02</span> 技能与兴趣</h2>
-      <div class="tags">
-        <span class="tag">HTML / CSS</span>
-        <span class="tag">JavaScript</span>
-        <span class="tag">Python</span>
-        <span class="tag">Git / GitHub</span>
-        <span class="tag">命令行</span>
-        <span class="tag">设计基础</span>
-        <span class="tag">持续学习</span>
-      </div>
-    </section>
-
-    <section class="section container" id="projects">
-      <h2><span class="num">03</span> 项目</h2>
-      <div class="cards">
-        <article class="card">
-          <div class="card-icon">🌐</div>
-          <h3>个人主页</h3>
-          <p>你正在浏览的这个站点，用纯静态 HTML/CSS/JS 构建并部署在 GitHub Pages。</p>
-          <span class="card-tag">Web</span>
-        </article>
-        <article class="card">
-          <div class="card-icon">📝</div>
-          <h3>待办清单</h3>
-          <p>一个轻量的待办事项小工具，用来练习 DOM 操作与本地存储。</p>
-          <span class="card-tag">JavaScript</span>
-        </article>
-        <article class="card">
-          <div class="card-icon">🧪</div>
-          <h3>学习笔记</h3>
-          <p>把日常学习中的命令、技巧和小实验整理成可检索的笔记。</p>
-          <span class="card-tag">Notes</span>
-        </article>
-      </div>
-    </section>
-
-    <section class="section container" id="contact">
-      <h2><span class="num">04</span> 联系</h2>
-      <p>欢迎在 GitHub 上找到我，交流想法或一起做点小项目。</p>
-      <div class="contact-links">
-        <a class="btn primary" href="https://github.com/bfsdxy" target="_blank" rel="noopener">GitHub · @bfsdxy</a>
-        <a class="btn ghost" href="#top">回到顶部</a>
+    <section class="section container" id="contact" aria-labelledby="contact-title">
+      <div class="contact-card">
+        <div>
+          <h2 id="contact-title"><span class="num">03</span>联系</h2>
+          <p>想交流项目或想法，欢迎来 GitHub 找我。</p>
+        </div>
+        <div class="contact-links">
+          <a class="btn primary" href="https://github.com/bfsdxy" target="_blank" rel="noopener">GitHub · @bfsdxy <span aria-hidden="true">↗</span></a>
+          <a class="btn ghost" href="#top">回到顶部 ↑</a>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span>© <span id="year">2026</span> bfsdxy</span>
-      <span>用 HTML &amp; CSS 手工构建 · 托管于 GitHub Pages</span>
+      <span>© <span id="year">2026</span> 赵博轩 · bfsdxy</span>
+      <span>纯 HTML / CSS / JavaScript 构建 · 托管于 GitHub Pages</span>
     </div>
   </footer>
 
